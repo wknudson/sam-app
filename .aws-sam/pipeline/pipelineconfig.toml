@@ -1,0 +1,19 @@
+version = 0.1
+
+[default.pipeline_bootstrap.parameters]
+pipeline_user = "arn:aws:iam::147544872545:user/aws-sam-cli-managed-testing-pipeline-r-PipelineUser-U0C05sKikNYG"
+permissions_provider = "AWS IAM"
+
+[testing.pipeline_bootstrap.parameters]
+pipeline_execution_role = "arn:aws:iam::147544872545:role/aws-sam-cli-managed-testing-p-PipelineExecutionRole-dbBJbwav4MZ6"
+cloudformation_execution_role = "arn:aws:iam::147544872545:role/aws-sam-cli-managed-testi-CloudFormationExecutionRo-JwUdoIg2rZf3"
+artifacts_bucket = "aws-sam-cli-managed-testing-pipeli-artifactsbucket-oehxkmezmoev"
+image_repository = ""
+region = "us-east-2"
+
+[prod.pipeline_bootstrap.parameters]
+pipeline_execution_role = "arn:aws:iam::147544872545:role/aws-sam-cli-managed-prod-pipe-PipelineExecutionRole-2LMUG8pjDezE"
+cloudformation_execution_role = "arn:aws:iam::147544872545:role/aws-sam-cli-managed-prod--CloudFormationExecutionRo-Kkh5fhAFqZZU"
+artifacts_bucket = "aws-sam-cli-managed-prod-pipeline--artifactsbucket-knsg01imqp5i"
+image_repository = ""
+region = "us-east-2"
